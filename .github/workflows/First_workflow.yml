@@ -1,6 +1,8 @@
 
 name: First_workflow
-on: push
+on: 
+    schedule:
+      - cron: "*/1 * * * *"
 
 jobs:
   job1:
