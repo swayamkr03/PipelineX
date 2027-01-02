@@ -90,7 +90,7 @@ jobs:
         - name: Creatingg custom folder download
           run: |
               mkdir -p single_file
-              mdir -p download_directory
+              mkdir -p download_directory
         - name: checking current directory
           run: |
               pwd
